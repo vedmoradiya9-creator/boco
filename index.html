@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Boco Review</title>
-<meta name="claude:search" content="An animated QR-code review landing page for Boco, a cafe in Surat. Chocolate brown and sunny yellow look with floating music notes and coffee cups, a steaming cup logo, five animated stars, and a fresh generated review every time with a copy button that opens Google reviews, plus WhatsApp and Instagram buttons.">
+<meta name="claude:search" content="An animated QR-code review landing page for Boco, a cafe in Surat. Chocolate brown and sunny yellow look with floating music notes and coffee cups, the Boco wordmark logo, five animated stars, and a fresh generated review every time with a copy button that opens Google reviews, plus WhatsApp and Instagram buttons.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap">
 <style>
@@ -78,16 +78,21 @@ h1{color:#2b1a0e}
 <body>
 <div class="bg" id="bg" aria-hidden="true"></div>
 <main class="col">
-  <svg class="logo" viewBox="0 0 230 160" role="img" aria-label="Boco logo">
-    <defs><radialGradient id="g" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#7a4a22"/><stop offset="1" stop-color="#2a1709"/></radialGradient></defs>
-    <rect x="3" y="3" width="224" height="154" rx="18" fill="url(#g)" stroke="#ffc933" stroke-width="3"/>
-    <circle cx="115" cy="80" r="66" fill="none" stroke="#fff" stroke-width="2.5"/>
-    <g fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-      <path class="steam" d="M102 48c-4-5 4-8 0-13"/><path class="steam" d="M115 48c-4-5 4-8 0-13"/><path class="steam" d="M128 48c-4-5 4-8 0-13"/>
-      <path d="M95 54h40v6a16 16 0 0 1-16 16h-8a16 16 0 0 1-16-16z"/><path d="M135 57h4a6 6 0 0 1 0 12h-5"/><path d="M90 81h50"/>
+  <svg class="logo" viewBox="0 0 360 160" role="img" aria-label="Boco logo">
+    <rect width="360" height="160" rx="24" fill="#38241a"/>
+    <g transform="translate(24 32)" fill="#f5b800">
+      <path d="M0 26Q0 0 26 0H44Q70 0 70 26V34Q70 44 62 48Q72 54 72 66V70Q72 96 46 96H26Q0 96 0 70Z"/>
+      <path class="steam" d="M20 36c-5-5 5-8 0-15M33 36c-5-5 5-8 0-15" fill="none" stroke="#38241a" stroke-width="3.2" stroke-linecap="round"/>
+      <g fill="#38241a"><path d="M9 64L28 54L54 60L50 77L26 83L8 74Z"/></g>
+      <path d="M13 67L28 60L48 65M26 62V78" fill="none" stroke="#f5b800" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="82" y="0" width="70" height="96" rx="35"/>
+      <rect x="107" y="30" width="20" height="36" rx="10" fill="#38241a"/>
+      <rect x="162" y="0" width="70" height="96" rx="32"/>
+      <rect x="186" y="30" width="16" height="36" rx="8" fill="#38241a"/>
+      <rect x="217" y="38" width="22" height="20" rx="6" fill="#38241a"/>
+      <rect x="242" y="0" width="70" height="96" rx="35"/>
+      <rect x="267" y="30" width="20" height="36" rx="10" fill="#38241a"/>
     </g>
-    <text x="115" y="106" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="32" fill="#fff" letter-spacing="4">BOCO</text>
-    <text x="115" y="126" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="600" font-size="11" fill="#fff" letter-spacing="5">CAFE</text>
   </svg>
   <h1 id="name" class="rise" style="animation-delay:.15s"></h1>
   <p class="addr rise" id="addr" style="animation-delay:.25s"></p>
